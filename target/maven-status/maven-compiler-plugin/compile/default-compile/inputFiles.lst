@@ -1,0 +1,17 @@
+C:\redis\Microkernel\src\main\java\org\example\MicroKernelApplication.java
+C:\redis\Microkernel\src\main\java\org\example\plugins\payments\CreditCard.java
+C:\redis\Microkernel\src\main\java\org\example\demo\impl\VehicleImpl.java
+C:\redis\Microkernel\src\main\java\org\example\core\Payment.java
+C:\redis\Microkernel\src\main\java\org\example\plugins\payments\Paypal.java
+C:\redis\Microkernel\src\main\java\org\example\demo\impl\VehicleFactory.java
+C:\redis\Microkernel\src\main\java\org\example\plugins\modules\ModuleB.java
+C:\redis\Microkernel\src\main\java\org\example\plugins\modules\ModuleA.java
+C:\redis\Microkernel\src\main\java\org\example\plugins\payments\UPI.java
+C:\redis\Microkernel\src\main\java\org\example\enums\PaymentTypeEnum.java
+C:\redis\Microkernel\src\main\java\org\example\uitls\PaymentsUtils.java
+C:\redis\Microkernel\src\main\java\org\example\core\Plugin.java
+C:\redis\Microkernel\src\main\java\org\example\dto\PaymentClass.java
+C:\redis\Microkernel\src\main\java\org\example\dto\PaymentDto.java
+C:\redis\Microkernel\src\main\java\org\example\demo\service\Vehicle.java
+C:\redis\Microkernel\src\main\java\org\example\plugins\payments\DebitCard.java
+C:\redis\Microkernel\src\main\java\org\example\plugins\payments\NetBanking.java
