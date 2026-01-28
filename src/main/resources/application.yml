@@ -1,0 +1,12 @@
+server :
+  port : 8088
+
+plugin :
+  module :
+    A :
+      enabled : true
+
+
+payments :
+  upi :
+    allowed : TRUE
